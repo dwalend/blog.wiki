@@ -14,6 +14,8 @@
 
 [Maybe use JavaFX and ScalaFX to visualize Mandelbrot](http://www.scottlogic.com/blog/2014/08/15/using-akka-and-scala-to-render-a-mandelbrot-set.html)
 
+[Logo and Scala](https://github.com/ktonga/reactive-turtle)
+
 # Writing the Blog
 
 # Blog Topics
