@@ -32,6 +32,12 @@
 
 [Local dynamodb](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Tools.DynamoDBLocal.html)
 
+#CSVs
+
+[Apache CSV](http://commons.apache.org/proper/commons-csv/)
+
+[Parboiled CSV gist](https://gist.github.com/tksk/1299081)
+
 # Writing the Blog
 
 # Blog Topics
