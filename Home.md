@@ -16,6 +16,22 @@
 
 [Logo and Scala](https://github.com/ktonga/reactive-turtle)
 
+# DynamoDb
+
+[Java SDK and stand-alone](http://pragmaticintegrator.wordpress.com/2013/06/27/using-aws-java-sdk-with-aws-dynamodb/)
+
+[Async Scala client for AWS](https://github.com/pellucidanalytics/aws-wrap)
+
+[Another Scala client for AWS](https://github.com/seratch/AWScala)
+
+[An Akka client for dynamodb](https://github.com/piotrga/async-dynamo)
+
+[Another scala client for dynamodb](http://java.dzone.com/articles/scala-dynamo-scala-and-java)
+
+[AWS's javadoc for their client](http://docs.aws.amazon.com/AWSJavaSDK/latest/javadoc/)
+
+[Local dynamodb](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Tools.DynamoDBLocal.html)
+
 # Writing the Blog
 
 # Blog Topics
