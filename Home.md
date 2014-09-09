@@ -14,6 +14,8 @@
 
 [Maybe use JavaFX and ScalaFX to visualize Mandelbrot](http://www.scottlogic.com/blog/2014/08/15/using-akka-and-scala-to-render-a-mandelbrot-set.html)
 
+[Maybe use scala-js to visualize some timing results](http://blog.knoldus.com/2014/09/03/meet-up-on-scalas-evolving-ecosystem-introduction-to-scala-js/)
+
 [Logo and Scala](https://github.com/ktonga/reactive-turtle)
 
 # DynamoDb
