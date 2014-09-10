@@ -50,6 +50,14 @@ Graph Structures in Scala
 
 Semirings in Scala
 
+# Projects
+
+Draw the logos for the site using ScalaFx
+
+Try compiling and running the algorithms in scala.js
+
+Performance graphs of the algorithms
+
 Enron as a graph
 
 Betweenness and Enron and the Pirates' Den
