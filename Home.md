@@ -52,6 +52,8 @@ Semirings in Scala
 
 # Projects
 
+Blog in scala via the repl and s""
+
 Draw the logos for the site using ScalaFx
 
 Try compiling and running the algorithms in scala.js
