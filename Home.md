@@ -4,6 +4,8 @@
 
 [Akka on Docker](http://www.cakesolutions.net/teamblogs/akka-clustering-and-remoting-application-scaling)
 
+[Akka Redis](https://github.com/debasishg/scala-redis-nb)
+
 # Graphs
 
 # Scala 
@@ -46,7 +48,20 @@
 # AWS
 
 [Other Amazon Services](https://developer.amazon.com/public/solutions)
+
 # Writing the Blog
+
+[Blogging using Jekyll](http://ocramius.github.io/blog/moving-my-blog-to-jekyll/)
+
+[And Poole](http://joshualande.com/jekyll-github-pages-poole/)
+
+[Github's top page](https://pages.github.com/)
+
+[Jekyll](http://jekyllrb.com/docs/usage/)
+
+[Joshua Lande's advice](http://joshualande.com/jekyll-github-pages-poole/)
+
+[Google Analytics](https://www.google.com/analytics/web/?et&authuser=0#report/visitors-overview/a54450354w87385227p90709066/%3Foverview-graphOptions.selected%3Danalytics.nthHour/)
 
 # Blog Topics
 
@@ -76,3 +91,6 @@ Graph visualization
 
 Graph visualization through time
 
+[Pull the old blog entries from java.net](http://import.jekyllrb.com/docs/home/)
+
+[Set up Feedburner for the blog](http://feedburner.google.com/fb/a/myfeeds)
