@@ -23,6 +23,7 @@
 [Logo and Scala](https://github.com/ktonga/reactive-turtle)
 
 [Scala's Parallel Collections](http://docs.scala-lang.org/overviews/parallel-collections/architecture.html#core_abstractions)
+
 # DynamoDb
 
 [Java SDK and stand-alone](http://pragmaticintegrator.wordpress.com/2013/06/27/using-aws-java-sdk-with-aws-dynamodb/)
@@ -62,6 +63,10 @@
 [Joshua Lande's advice](http://joshualande.com/jekyll-github-pages-poole/)
 
 [Google Analytics](https://www.google.com/analytics/web/?et&authuser=0#report/visitors-overview/a54450354w87385227p90709066/%3Foverview-graphOptions.selected%3Danalytics.nthHour/)
+
+[Disqus](https://intuitivecounter.disqus.com)
+
+[baseurl is url](http://jekyllrb.com/docs/github-pages/)
 
 # Blog Topics
 
