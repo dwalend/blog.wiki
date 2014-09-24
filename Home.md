@@ -16,7 +16,7 @@
 
 [Lots of Scala Libraries that at least two people like](https://github.com/lauris/awesome-scala)
 
-[Maybe use JavaFX and ScalaFX to visualize Mandelbrot](http://www.scottlogic.com/blog/2014/08/15/using-akka-and-scala-to-render-a-mandelbrot-set.html) Maybe [ScreenFX](http://vmario89.github.io/ScreenFX/) for part of that.
+Maybe use JavaFX and [Scala](https://code.google.com/p/scalafx/)[FX](https://github.com/scalafx/ScalaFX-Tutorials/tree/master/hello-sbt) to visualize [Mandelbrot](http://www.scottlogic.com/blog/2014/08/15/using-akka-and-scala-to-render-a-mandelbrot-set.html) Maybe [ScreenFX](http://vmario89.github.io/ScreenFX/) for part of that.
 
 [Maybe use scala-js to visualize some timing results](http://blog.knoldus.com/2014/09/03/meet-up-on-scalas-evolving-ecosystem-introduction-to-scala-js/)
 
