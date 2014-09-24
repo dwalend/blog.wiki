@@ -93,7 +93,7 @@ Blog in scala via the repl and s"" . See [A scala markdown processor](http://hen
 
 Draw the logos for the site using ScalaFx
 
-Try compiling and running the algorithms in scala.js
+Try compiling and running the algorithms in scala.js. See [this project](https://github.com/knoldus/ScalaJs_Weather_Report) for an example
 
 Performance graphs of the algorithms
 
