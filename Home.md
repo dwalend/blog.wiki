@@ -41,6 +41,9 @@
 
 [Parboiled CSV gist](https://gist.github.com/tksk/1299081)
 
+# AWS
+
+[Other Amazon Services](https://developer.amazon.com/public/solutions)
 # Writing the Blog
 
 # Blog Topics
