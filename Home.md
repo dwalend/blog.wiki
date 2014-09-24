@@ -18,6 +18,7 @@
 
 [Logo and Scala](https://github.com/ktonga/reactive-turtle)
 
+[Scala's Parallel Collections](http://docs.scala-lang.org/overviews/parallel-collections/architecture.html#core_abstractions)
 # DynamoDb
 
 [Java SDK and stand-alone](http://pragmaticintegrator.wordpress.com/2013/06/27/using-aws-java-sdk-with-aws-dynamodb/)
