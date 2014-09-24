@@ -16,13 +16,15 @@
 
 [Lots of Scala Libraries that at least two people like](https://github.com/lauris/awesome-scala)
 
-[Maybe use JavaFX and ScalaFX to visualize Mandelbrot](http://www.scottlogic.com/blog/2014/08/15/using-akka-and-scala-to-render-a-mandelbrot-set.html)
+[Maybe use JavaFX and ScalaFX to visualize Mandelbrot](http://www.scottlogic.com/blog/2014/08/15/using-akka-and-scala-to-render-a-mandelbrot-set.html) Maybe [ScreenFX](http://vmario89.github.io/ScreenFX/) for part of that.
 
 [Maybe use scala-js to visualize some timing results](http://blog.knoldus.com/2014/09/03/meet-up-on-scalas-evolving-ecosystem-introduction-to-scala-js/)
 
 [Logo and Scala](https://github.com/ktonga/reactive-turtle)
 
 [Scala's Parallel Collections](http://docs.scala-lang.org/overviews/parallel-collections/architecture.html#core_abstractions)
+
+[Java apps in the Mac App Store](http://speling.shemnon.com/blog/2014/04/10/getting-your-java-app-in-the-mac-app-store/)
 
 # DynamoDb
 
