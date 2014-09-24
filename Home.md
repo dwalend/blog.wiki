@@ -2,6 +2,8 @@
 
 [Akka on EC2](http://chrisloy.net/2014/05/11/akka-cluster-ec2-autoscaling.html)
 
+[Akka on Docker](http://www.cakesolutions.net/teamblogs/akka-clustering-and-remoting-application-scaling)
+
 # Graphs
 
 # Scala 
