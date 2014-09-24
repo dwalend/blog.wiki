@@ -2,9 +2,14 @@
 
 [Akka on EC2](http://chrisloy.net/2014/05/11/akka-cluster-ec2-autoscaling.html)
 
-[Akka on Docker](http://www.cakesolutions.net/teamblogs/akka-clustering-and-remoting-application-scaling)
+[Akka on Docker](http://www.cakesolutions.net/teamblogs/akka-clustering-and-remoting-application-scaling) [and more](http://www.warski.org/blog/2014/06/cluster-wide-javascala-application-deployments-with-docker-chef-and-amazon-opsworks/)
 
 [Akka Redis](https://github.com/debasishg/scala-redis-nb)
+
+[Reactive, Persistent Queue for Akka](http://www.warski.org/blog/2014/06/reactive-queue-with-akka-reactive-streams/)
+
+[Scalding](https://www.linkedin.com/today/post/article/20140609054221-79125483-monoids-in-scalding)
+
 
 # Graphs
 
