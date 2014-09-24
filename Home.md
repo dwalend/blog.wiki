@@ -22,7 +22,11 @@ Maybe use JavaFX and [Scala](https://code.google.com/p/scalafx/)[FX](https://git
 
 [Logo and Scala](https://github.com/ktonga/reactive-turtle)
 
+[Scala's Collections](http://docs.scala-lang.org/overviews/core/architecture-of-scala-collections.html)
+
 [Scala's Parallel Collections](http://docs.scala-lang.org/overviews/parallel-collections/architecture.html#core_abstractions)
+
+[Scala Type Classes](http://typelevel.org/blog/2013/06/24/deriving-instances-1.html)
 
 [Java apps in the Mac App Store](http://speling.shemnon.com/blog/2014/04/10/getting-your-java-app-in-the-mac-app-store/)
 
@@ -76,7 +80,7 @@ Intro to the blog
 
 Graph Structures in Scala
 
-Semirings in Scala
+Semirings in Scala (Fun with Semirings)[http://www.cl.cam.ac.uk/~sd601/papers/semirings.pdf]
 
 # Projects
 
