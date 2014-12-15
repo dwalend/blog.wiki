@@ -35,6 +35,10 @@ Maybe use JavaFX and [Scala](https://code.google.com/p/scalafx/)[FX](https://git
 
 [Java apps in the Mac App Store](http://speling.shemnon.com/blog/2014/04/10/getting-your-java-app-in-the-mac-app-store/)
 
+# And JavaScript
+
+[Examples](http://lihaoyi.github.io/hands-on-scala-js/#Hands-onScala.js)
+
 # DynamoDb
 
 [Java SDK and stand-alone](http://pragmaticintegrator.wordpress.com/2013/06/27/using-aws-java-sdk-with-aws-dynamodb/)
