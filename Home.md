@@ -12,6 +12,7 @@
 
 
 # Graphs
+[Try out PriorityMaps for Dijkstra's algorithm](http://www.ummels.de/2014/12/14/priority-maps-in-scala/)
 
 # Scala 
 
