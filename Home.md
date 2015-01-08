@@ -115,3 +115,5 @@ Graph visualization through time
 [Pull the old blog entries from java.net](http://import.jekyllrb.com/docs/home/)
 
 [Set up Feedburner for the blog](http://feedburner.google.com/fb/a/myfeeds)
+
+Use Activator and scala.js to create presentations. Maybe use Play.
