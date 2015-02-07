@@ -117,3 +117,7 @@ Graph visualization through time
 [Set up Feedburner for the blog](http://feedburner.google.com/fb/a/myfeeds)
 
 Use Activator and scala.js to create presentations. Maybe use Play.
+
+Build social networks from github contributions and google groups and gitter.
+
+Activator for enron and graph algorithms.
