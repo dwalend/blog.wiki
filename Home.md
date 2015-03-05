@@ -121,3 +121,5 @@ Use Activator and scala.js to create presentations. Maybe use Play.
 Build social networks from github contributions and google groups and gitter.
 
 Activator for enron and graph algorithms.
+
+Convert spray URL RequestBuilders into curl commands via pimped API.
