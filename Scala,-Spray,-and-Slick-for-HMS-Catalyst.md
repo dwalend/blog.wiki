@@ -37,9 +37,19 @@ Scala
     Extremely poor theatre for hourly consulting because you read and think instead of hammer the keyboard
 
 Slick
-
+  A database library that takes advantage of case classes, tuples, and functional programming
+  Plain SQL API available, too
+  3.0 supports nonblocking databases
+  Compact, clean code
+    Show table definitions
+  Composable
+    Show case classes
+  
 
 Spray
   Spray scale-up lets a web server potentially use all IO and all CPU.
+    Asyncrhonous, actor-based, fast, lightweight, modular and testable
+  Next version will be Akka-Http, based on Akka Streams
   Show URL DSL
   Show Route DSL
+  Show custom directive and case class
