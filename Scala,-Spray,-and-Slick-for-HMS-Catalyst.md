@@ -1,10 +1,9 @@
 Outline for a half-hour talk at HMS Catalyst
 
-* Scala
-
-** What?
-*** Scalable programming language http://www.scala-lang.org/what-is-scala.html
-**** Scales in scope -- scripting, javascript, desktop, servers, distributed
+# Scala
+## What?
+### Scalable programming language http://www.scala-lang.org/what-is-scala.html
+#### Scales in scope -- scripting, javascript, desktop, servers, distributed
 **** Scales for differences in experience 
 ***** Use scala as a better Java
 **** Has deep academic roots, especially Category Theory
