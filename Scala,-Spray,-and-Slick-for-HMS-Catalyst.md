@@ -1,6 +1,7 @@
 Outline for a half-hour talk at HMS Catalyst
 
 * Scala
+
 ** What?
 *** Scalable programming language http://www.scala-lang.org/what-is-scala.html
 **** Scales in scope -- scripting, javascript, desktop, servers, distributed
