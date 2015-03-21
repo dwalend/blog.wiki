@@ -1,17 +1,17 @@
 Outline for a half-hour talk at HMS Catalyst
 
-Scala
-  What?
-    Scalable programming language http://www.scala-lang.org/what-is-scala.html
-      Scales in scope -- scripting, javascript, desktop, servers, distributed
-      Scales for differences in experience 
-        Use scala as a better Java
-        Has deep academic roots, especially Category Theory
-      Scales for different coding styles
-        First-class functions and higher-order functions allows for custom control flow
-        Style support is built primarily from language primitives, not language changes
-        Strong support for Procedural, OO, and Functional styles
-      Scales through time?  
+* Scala
+** What?
+*** Scalable programming language http://www.scala-lang.org/what-is-scala.html
+**** Scales in scope -- scripting, javascript, desktop, servers, distributed
+**** Scales for differences in experience 
+***** Use scala as a better Java
+**** Has deep academic roots, especially Category Theory
+**** Scales for different coding styles
+***** First-class functions and higher-order functions allows for custom control flow
+***** Style support is built primarily from language primitives, not language changes
+***** Strong support for Procedural, OO, and Functional styles
+**** Scales through time?  
   Pros
     Gentle learning curve from Java -- Use scala as a better Java
       Out Javas Java in all but community and uptake
