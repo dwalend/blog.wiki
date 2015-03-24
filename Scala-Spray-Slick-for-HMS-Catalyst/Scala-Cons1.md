@@ -1,8 +1,11 @@
 # Scala - Cons
 
-# Very tall, intimidating learning curve
-## No barrier, or even a marker between the kiddie pool and the diving well
-# Read and think instead of hammer the keyboard
-## Extremely poor theatre for hourly consulting
-# The hardest part remains figuring out what problem to solve in context
-## Frees more time for less pleasant tasks
+## Very Intimidating Tall Learning Curve
+### Danger - contains Monads, Category Theory, etc.
+### No barrier, or even a marker between the kiddie pool and the diving well
+## Read and Think instead of "hammer the keyboard"
+### Extremely poor theatre for hourly consulting
+## Does not help figure out what problem to solve
+### Frees more time for this less pleasant task
+
+[Prev](Scala-Pros2.md) [Next](Scala-Cons2.md)

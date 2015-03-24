@@ -5,7 +5,6 @@ Outline for a half-hour talk at HMS Catalyst
 ### Scalable programming language http://www.scala-lang.org/what-is-scala.html
 #### Scales in scope -- scripting, javascript, desktop, servers, distributed
 #### Scales for differences in experience 
-##### Use scala as a better Java
 ##### Has deep academic roots, especially Category Theory
 #### Scales for different coding styles
 ##### First-class functions and higher-order functions allows for custom control flow
@@ -53,3 +52,5 @@ Outline for a half-hour talk at HMS Catalyst
 ## Show URL DSL
 ## Show Route DSL
 ## Show custom directive and case class
+
+[Start](Start.md)
