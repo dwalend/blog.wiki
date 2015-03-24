@@ -1,10 +1,12 @@
-# Scala
-## A Scalable Language
-# Slick
-## A minimalist DAO layer
-# Spray
-## A micro web-service framework
+## Scala
+### A Scalable Language
 
-# All examples are from the Shrine Data Steward project
+## Slick
+### A minimalist Database layer
+
+## Spray
+### A micro web-service framework
+
+### Examples are from the Shrine Data Steward project
 
 [Next](Scala-What.md)

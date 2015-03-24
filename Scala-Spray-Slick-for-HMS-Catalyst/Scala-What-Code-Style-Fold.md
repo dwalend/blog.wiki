@@ -1,12 +1,12 @@
-# FP Option.fold()()
+# FP with Option.fold()()
 
-# Option's fold()() method takes two functions
+## Option's fold()() method takes two functions
 
 ```Scala
 def fold[Out](ifEmpty: ⇒ Out)(f: (T) ⇒ Out): Out
 ```
 
-### Some[T].fold()() evaluates the right function (which takes the value as an argument).
+### Some[T].fold()() evaluates the right function with the value as an argument
 ### None[T].fold()() evaluates the left (no-argument) function
 
 ```Scala

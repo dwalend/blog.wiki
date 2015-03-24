@@ -1,17 +1,15 @@
 # [Spray.io](http://spray.io/introduction/what-is-spray/)
 
-## A micro web-service framework
+## A micro web-service library
 ### [Asyncrhonous, actor-based, nio-based, fast, lightweight, modular, and testable](http://spray.io/introduction/what-is-spray/)
-#### Spray can potentially makes use of all IO and all CPU
-## Provides Domain-Specific Languages for [calling URLs for web clients](https://open.med.harvard.edu/vvc/viewvc.cgi/shrine/trunk/code/steward/src/test/scala/net/shrine/steward/StewardServiceSpec.scala?view=markup)
-## Provides DSL for [creating Routes for web servers](https://open.med.harvard.edu/vvc/viewvc.cgi/shrine/trunk/code/steward/src/main/scala/net/shrine/steward/StewardService.scala?view=markup)
-## Next version will be Akka-Http Based on Akka Streams
-### Play2's internals being rewritten to use Akka-Http
+#### A Spray Route builds an HttpResponse from an HttpRequest
+### The server provides Akka Actors and a thread pool to feed HttpRequests into Routes
+### Spray might use all IO and all CPU to serve web pages with a gentle degrade
+#### Timeout 500s, but not system failure
+## Provides domain-specific languages to
+### Call URLs for web clients
+### Create Routes for web servers
+## [Next version will be renamed Akka-Http, built on Akka Streams](http://typesafe.com/blog/typesafe-gets-sprayed)
+### [Play2's internals to be rewritten to use Akka-Http](http://typesafe.com/blog/typesafe-gets-sprayed)
 
-[Prev](Slick.md) [Next](WrapUp.md)
-
-
-
-## Show URL DSL
-## Show Route DSL
-## Show custom directive and case class
+[Prev](Slick-Query.md) [Next](Spray-Url.md)

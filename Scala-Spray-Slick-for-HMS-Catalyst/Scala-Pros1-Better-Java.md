@@ -1,6 +1,7 @@
 # Case Classes
 
-## A Case Class from [Shrine's data steward](https://open.med.harvard.edu/vvc/viewvc.cgi/shrine/trunk/code/steward/src/main/scala/net/shrine/steward/db/StewardDatabase.scala?view=markup)
+## Case Classes are Scala's common currency
+### From [Shrine's data steward](https://open.med.harvard.edu/vvc/viewvc.cgi/shrine/trunk/code/steward/src/main/scala/net/shrine/steward/db/StewardDatabase.scala?view=markup)
 
 
 ```Scala
@@ -11,12 +12,16 @@ case class QueryParameters(userIdOption:Option[UserId] = None,
                             sortByOption:Option[String] = None,
                             sortOrder:SortOrder = SortOrder.ascending
                           )
+
+val everything = QueryParameters()
+val justDave = QueryParameters(userIdOption = Some("dave"))
+val justDaveByDate = justDave.copy(sortByOption = Some("date"))
 ```
 
-## Decompile
+## Decompile via javap
 
 ```bash
-javap -p -cp /Users/david/projects/shrine-trunk/code/steward/target/classes net.shrine.steward.db.QueryParameters
+> javap -p -cp .../target/classes net.shrine.steward.db.QueryParameters
 ```
 
 ```Java
@@ -46,10 +51,10 @@ public class QueryParameters implements Product,Serializable {
 
 //correct equals(), hashcode(), and a toString() that can be cut and pasted
 
+  public boolean equals(Object);
   public boolean canEqual(Object);
   public int hashCode();
   public String toString();
-  public boolean equals(Object);
 
 //Default values for the constructor
 
@@ -66,7 +71,7 @@ public class QueryParameters implements Product,Serializable {
   public static Option<TopicState> apply$default$2();
   public static Option<String> apply$default$1();
 
-//Standard creation and decomposition via apply, unapply, tupled, and copy constructors
+//Standard creation and decomposition via apply(), unapply(), tupled(), and copy() constructors
 
   public static Option<Tuple6<Option<String>, Option<TopicState>, Option<Object>, Option<Object>, Option<String>, SortOrder>> unapply(QueryParameters);
   public static QueryParameters apply(Option<String>, Option<TopicState>, Option<Object>, Option<Object>, Option<String>, SortOrder);
@@ -93,7 +98,7 @@ public class QueryParameters implements Product,Serializable {
 
 public final class QueryParameters$ extends runtime.AbstractFunction6<Option<String>, Option<TopicState>, Option<Object>, Option<Object>, Option<String>, SortOrder, QueryParameters> implements Serializable {
 
-  //apply() and unapply for construction and deconstruction
+  //apply() and unapply() for construction and deconstruction
 
   public QueryParameters apply(Option<String>, Option<TopicState>, Option<Object>, Option<Object>, Option<String>, SortOrder);
   public Object apply(Object, Object, Object, Object, Object, Object);
@@ -111,7 +116,7 @@ public final class QueryParameters$ extends runtime.AbstractFunction6<Option<Str
   public Option<String> $lessinit$greater$default$5();
   public SortOrder $lessinit$greater$default$6();
 
-//readResolve for a singleton and a useful toString()
+//readResolve() for a singleton and another useful toString()
 
   public final String toString();
   private Object readResolve();

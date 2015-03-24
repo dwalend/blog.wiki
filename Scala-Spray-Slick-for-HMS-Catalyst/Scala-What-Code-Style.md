@@ -1,10 +1,13 @@
-# Scala Enables Different Coding Styles
+## Scala Enables Different Coding Styles
 
-# First-class functions and higher-order functions allows for custom control flow
-## Deep academic roots in Category Theory to support expressiveness
-## Strongly typed, with the most complete type system in common usage
-# Style support is built primarily from language primitives, not language changes
+## Custom control flow
+### First-class functions and higher-order functions
+### Deep academic roots in Category Theory to support expressiveness
+### Style support is built primarily from language primitives, not language changes
+## Strongly typed - the most complete type system in use
+## Solid platform for Domain-Specific Languages
+### Spray Routes
 ## Comes with strong support for Procedural, OO, and Functional styles
-## A very good platform for Domain-Specific Languages (like Spray routing)
+
 
 [Prev](Scala-What.md) [Next](Scala-What-Option.md)

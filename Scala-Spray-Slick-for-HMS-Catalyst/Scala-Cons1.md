@@ -1,7 +1,7 @@
 # Scala - Cons
 
-## Very Intimidating Tall Learning Curve
-### Danger - contains Monads, Category Theory, etc.
+## Intimidating, Tall Learning Curve
+### Danger - Contains Monads, Category Theory, Rich Type System
 ### No barrier, or even a marker between the kiddie pool and the diving well
 ## Read and Think instead of "hammer the keyboard"
 ### Extremely poor theatre for hourly consulting
