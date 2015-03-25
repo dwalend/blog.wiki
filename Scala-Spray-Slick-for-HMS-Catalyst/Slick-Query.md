@@ -33,10 +33,10 @@
   def selectTopicsForResearcher(parameters:QueryParameters):ResearchersTopics = {
     require(parameters.userIdOption.isDefined,"A researcher's parameters must supply a user id")
     database.withSession { implicit session: Session =>
-      ResearchersTopics.create(parameters.userIdOption.get,
-                                topicCountQuery(parameters).length.run,
-                                parameters.skipOption.getOrElse(0),
-                                topicSelectQuery(parameters).list)
+      ResearchersTopics(parameters.userIdOption.get,
+                        topicCountQuery(parameters).length.run,
+                        parameters.skipOption.getOrElse(0),
+                        topicSelectQuery(parameters).list)
     }
   }
 

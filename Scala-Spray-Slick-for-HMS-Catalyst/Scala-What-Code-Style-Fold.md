@@ -11,7 +11,7 @@ def fold[Out](ifEmpty: ⇒ Out)(f: (T) ⇒ Out): Out
 
 ```Scala
 val yourOption:Option[String] = ...
-val stringToPrint = yourOption.fold(" ")(string => s"!$string!")
+val stringToPrint = yourOption.fold(".")(string => s"!$string!")
 ```
 
 

@@ -1,6 +1,6 @@
 # [Spray.io](http://spray.io/introduction/what-is-spray/)
 
-## A micro web-service library
+## A web microservice library
 ### [Asyncrhonous, actor-based, nio-based, fast, lightweight, modular, and testable](http://spray.io/introduction/what-is-spray/)
 #### A Spray Route builds an HttpResponse from an HttpRequest
 ### The server provides Akka Actors and a thread pool to feed HttpRequests into Routes
