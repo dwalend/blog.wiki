@@ -94,7 +94,7 @@ Semirings in Scala (Fun with Semirings)[http://www.cl.cam.ac.uk/~sd601/papers/se
 
 Testing with type safe config.
 
-DataSources for testing.
+CQRS and Slick.
 
 # Projects
 
