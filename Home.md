@@ -92,6 +92,10 @@ Graph Structures in Scala
 
 Semirings in Scala (Fun with Semirings)[http://www.cl.cam.ac.uk/~sd601/papers/semirings.pdf]
 
+Testing with type safe config.
+
+DataSources for testing.
+
 # Projects
 
 Blog in scala via the repl and s"" . See [A scala markdown processor](http://henkelmann.eu/2011/01/06/actuarius_release_note) and [a list](http://stackoverflow.com/questions/19784525/recommended-java-scala-library-for-converting-markdown-to-html-and-pdf) and [another list](http://brizzled.clapper.org/blog/2010/02/10/parsing-markdown-in-scala/)
@@ -123,3 +127,4 @@ Build social networks from github contributions and google groups and gitter.
 Activator for enron and graph algorithms.
 
 Convert spray URL RequestBuilders into curl commands via pimped API.
+
