@@ -14,6 +14,11 @@
 # Graphs
 [Try out PriorityMaps for Dijkstra's algorithm](http://www.ummels.de/2014/12/14/priority-maps-in-scala/)
 
+# Graph data
+
+[http://gking.harvard.edu](http://gking.harvard.edu)
+
+
 # Scala 
 
 [Orwell on Scala](http://hilton.org.uk/blog/george-orwell-rules-scala)
@@ -127,4 +132,3 @@ Build social networks from github contributions and google groups and gitter.
 Activator for enron and graph algorithms.
 
 Convert spray URL RequestBuilders into curl commands via pimped API.
-
