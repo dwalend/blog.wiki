@@ -41,6 +41,8 @@ Maybe use JavaFX and [Scala](https://code.google.com/p/scalafx/)[FX](https://git
 
 [Java apps in the Mac App Store](http://speling.shemnon.com/blog/2014/04/10/getting-your-java-app-in-the-mac-app-store/)
 
+[Scala vs Java8](http://scalavsjdk8.blogspot.co.uk/2015/05/why-i-still-prefer-scala-after-java-8.html)
+
 # And JavaScript
 
 [Examples](http://lihaoyi.github.io/hands-on-scala-js/#Hands-onScala.js)
