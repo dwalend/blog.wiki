@@ -1,6 +1,6 @@
 # Distributed Computing
 
-[Cost and Complexity of Distributed Computing](http://blog.acolyer.org/2015/06/05/scalability-but-at-what-cost/)
+[Cost and Complexity of Distributed Computing -  COST](http://blog.acolyer.org/2015/06/05/scalability-but-at-what-cost/)
 
 [Akka on EC2](http://chrisloy.net/2014/05/11/akka-cluster-ec2-autoscaling.html)
 
