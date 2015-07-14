@@ -1,5 +1,7 @@
 # Distributed Computing
 
+[Cost and Complexity of Distributed Computing](http://blog.acolyer.org/2015/06/05/scalability-but-at-what-cost/)
+
 [Akka on EC2](http://chrisloy.net/2014/05/11/akka-cluster-ec2-autoscaling.html)
 
 [Akka on Docker](http://www.cakesolutions.net/teamblogs/akka-clustering-and-remoting-application-scaling) [and more](http://www.warski.org/blog/2014/06/cluster-wide-javascala-application-deployments-with-docker-chef-and-amazon-opsworks/)
