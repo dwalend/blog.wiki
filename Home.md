@@ -20,6 +20,9 @@
 
 [http://gking.harvard.edu](http://gking.harvard.edu)
 
+[https://dataverse.harvard.edu/dataset.xhtml?persistentId=hdl:1902.1/17257](graph of scientists)
+
+[https://dataverse.harvard.edu/dataset.xhtml?persistentId=hdl:1902.1/12898](Crimson Hexagon)
 
 # Scala 
 
