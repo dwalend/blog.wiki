@@ -98,6 +98,8 @@ Maybe use JavaFX and [Scala](https://code.google.com/p/scalafx/)[FX](https://git
 
 # Blog Topics
 
+Re: Pimping Config
+
 Intro to the blog
 
 Graph Structures in Scala
@@ -109,6 +111,8 @@ Testing with type safe config.
 CQRS and Slick.
 
 # Projects
+
+Common API for AWS - DynamoDb to start - Scala and Scala.js.
 
 Blog in scala via the repl and s"" . See [A scala markdown processor](http://henkelmann.eu/2011/01/06/actuarius_release_note) and [a list](http://stackoverflow.com/questions/19784525/recommended-java-scala-library-for-converting-markdown-to-html-and-pdf) and [another list](http://brizzled.clapper.org/blog/2010/02/10/parsing-markdown-in-scala/)
 
