@@ -144,4 +144,4 @@ Activator for enron and graph algorithms.
 
 Convert spray URL RequestBuilders into curl commands via pimped API.
 
-Chinese Checkers.
+Chinese Checkers. On dynamo and AWS lambda.
