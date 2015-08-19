@@ -116,7 +116,7 @@ Common API for AWS - DynamoDb to start - Scala and Scala.js.
 
 Blog in scala via the repl and s"" . See [A scala markdown processor](http://henkelmann.eu/2011/01/06/actuarius_release_note) and [a list](http://stackoverflow.com/questions/19784525/recommended-java-scala-library-for-converting-markdown-to-html-and-pdf) and [another list](http://brizzled.clapper.org/blog/2010/02/10/parsing-markdown-in-scala/)
 
-Draw the logos for the site using ScalaFx
+Draw the logos for the site using Scala.js and D3 or Processing
 
 Try compiling and running the algorithms in scala.js. See [this project](https://github.com/knoldus/ScalaJs_Weather_Report) for an example
 
@@ -143,3 +143,5 @@ Build social networks from github contributions and google groups and gitter.
 Activator for enron and graph algorithms.
 
 Convert spray URL RequestBuilders into curl commands via pimped API.
+
+Chinese Checkers.
