@@ -145,3 +145,5 @@ Activator for enron and graph algorithms.
 Convert spray URL RequestBuilders into curl commands via pimped API.
 
 Chinese Checkers. On dynamo and AWS lambda.
+
+Scala.js/node.js command line support. (Blend https://github.com/sbt/sbt/blob/be8175ba0cfc3379026e454b66643b07b8d07962/main/src/main/scala/sbt/Defaults.scala runMain with https://github.com/scala-js/scala-js/blob/5f3e04e503f7ef725bd23af5712d2179dd1c20d0/sbt-plugin/src/main/scala/scala/scalajs/sbtplugin/ScalaJSPluginInternal.scala runMain to get the commands through. Hope for the best after that.)
