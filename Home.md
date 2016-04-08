@@ -48,6 +48,15 @@ Maybe use JavaFX and [Scala](https://code.google.com/p/scalafx/)[FX](https://git
 
 [Scala vs Java8](http://scalavsjdk8.blogspot.co.uk/2015/05/why-i-still-prefer-scala-after-java-8.html)
 
+apply(Config):Try[X] - look for matching constructor and build that thing
+
+Can Config's extended json be a scala dsl?
+
+Or bring up the system via running a Scala REPL script that returns the working system.
+
+
+
+
 # And JavaScript
 
 [Examples](http://lihaoyi.github.io/hands-on-scala-js/#Hands-onScala.js)
