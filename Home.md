@@ -124,6 +124,7 @@ CQRS and Slick.
 example annotation and links in the project list. (Link to github via line numbers (!))
 
 Pure scala typesafe config clone
+    With programatic access to comments??
 
 Common API for AWS - DynamoDb to start - Scala and Scala.js.
 
