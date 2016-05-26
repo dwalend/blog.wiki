@@ -61,6 +61,8 @@ Or bring up the system via running a Scala REPL script that returns the working 
 
 [Examples](http://lihaoyi.github.io/hands-on-scala-js/#Hands-onScala.js)
 
+Look into using the [Atom editor](http://michele.sciabarra.com/2016/06/17/scala/ScalaGoodies/index.html) as a component. Might be too much python.
+
 # DynamoDb
 
 [Java SDK and stand-alone](http://pragmaticintegrator.wordpress.com/2013/06/27/using-aws-java-sdk-with-aws-dynamodb/)
