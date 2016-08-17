@@ -53,6 +53,10 @@ Devices
 
 Latest iPhones are iPhone 6 and 6S, for about $700.
 
+Blu Life One X for ~ $150. PC magazine really liked it. http://www.pcmag.com/article2/0,2817,2497072,00.asp
+
+"True Android devotees should spring for the latest pair of Google Nexus handset, the 5X and 6P." http://www.cnet.com/topics/phones/buying-guide/
+
 
 Open Questions 
 
