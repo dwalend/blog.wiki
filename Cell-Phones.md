@@ -1,10 +1,10 @@
 What's important:
 
 Need texting. Maybe phones. Wifi (via xfinity when on the move) may be enough.
-Beam
+Beam.in
 Uber and Lyft
 Some kind of map app.
-Alexa - not a great option available for either, but more available on iPhone. http://www.techhive.com/article/3068187/software/apps-that-put-amazon-alexa-on-your-phone-arent-as-good-as-they-could-be.html
+Alexa - not a great option available for either, but more available on iPhone. (Could make for an interesting android project) http://www.techhive.com/article/3068187/software/apps-that-put-amazon-alexa-on-your-phone-arent-as-good-as-they-could-be.html
 Some platform I can hack. Android is better than iOS: Scala v Swift.
 Phone insurance - Definitely want that.
 
@@ -25,7 +25,7 @@ Small carriers - Consumer Cellular, Ting, and Republic Wireless - may be cheaper
 
 Deb already has a prepaid plan. Maybe piggybacking on that would be OK.
 
-? Look into GoogleFi
+GoogleFi - http://www.pcmag.com/article2/0,2817,2489872,00.asp - as of 8-2015, Nexus 6 only. Swaps between Sprint, T-mobile, and wifi (without dropping a call). Price is about right. Not sure if it's a google experiment or a long-term thing. Worth considering if either it works beyond nexus 6 or nexus 6 is the right fit.
 
 "The top four carriers in our Readers' Choice poll last year were all virtual: Consumer Cellular on AT&T, Republic Wireless on Sprint, and Straight Talk and MetroPCS on T-Mobile.
 
@@ -34,6 +34,12 @@ AT&T owns Cricket; Sprint owns Boost and Virgin; T-Mobile owns MetroPCS; and Goo
 "there are a few popular unlocked phones—most notably the Google Nexus series, the Moto X, and the iPhone 6 and 6s—that work just fine on all the national and prepaid carriers."
 
 "If you want to spend a total of $100-300 for your phone, opening yourself up to unlocked phones gives you some high-quality choices that aren't in carrier lineups. Blu Products sells several Android models in that price range, and we expect to see more from Huawei's Honor line in the future."
+
+US Mobile's minimum is an a la cart menu, minimum is $2 + $2 for 100MB data (100 minutes of talk is $3, 100 texts is $2) "which is pretty impressive, and you can scale your plan up from there. The carrier uses T-Mobile's LTE network with any T-Mobile-compatible phone." https://www.usmobile.com/
+
+TPO at $8/month for 1,000 minutes and 500MB, $12.50 for 2 GB and scaling up to 7GB for $60. https://store.tpo.com/plans. Sprint.
+
+Republic Wireless https://republicwireless.com/cell-phone-plans/ $20/mo for 1GB data. $30/mo for 2 GB. Wifi emphasis. Sprint or T-Mobile networks.
 
 How much data?
 
