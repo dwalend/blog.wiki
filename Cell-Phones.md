@@ -59,10 +59,18 @@ Devices
 
 Latest iPhones are iPhone 6 and 6S, for about $700.
 
-Blu Life One X for ~ $150. PC magazine really liked it. http://www.pcmag.com/article2/0,2817,2497072,00.asp
+Lots of Android phones in a table: http://www.pcmag.com/article2/0,2817,2483688,00.asp 
+
+"If you want a pure Google experience, then you want to go for either Nexus or Motorola devices, both of which deliver very clean, Google-centric versions of the software."
+
+
+Blu Life One X for ~ $150. PC magazine really liked it. http://www.pcmag.com/article2/0,2817,2497072,00.asp " Blu promises an update to Android 6.0 Marshmallow in early 2016."
+
+Moto G ~ $220 with 16 GB . http://www.pcmag.com/article2/0,2817,2488823,00.asp "Just picking up the phone reveals the time and your notifications, taking a lot of unnecessary Power button presses or screen taps out of the equation. In the camera, being able to tap anywhere on the screen to take a photo is hugely refreshing, and makes it much easier to take spur-of-the-moment shots. And Moto Assist automatically mutes the phone when you're sleeping." "On my 16GB unit, 11.81GB was free—that's the largest percentage of free space I've ever seen on a non-Google Android phone."
 
 "True Android devotees should spring for the latest pair of Google Nexus handset, the 5X and 6P." http://www.cnet.com/topics/phones/buying-guide/
 
+Google Nexus 6P $470 http://www.pcmag.com/article2/0,2817,2493305,00.asp "...sensor hub (which powers Doze, the power-saving feature in Marshmallow that puts apps into deep sleep when unused), an accelerometer, a gyroscope, a barometer, a proximity/ambient light sensor, a hall sensor (to detect magnetic fields), dual-band (2.4 and 5GHz) 802.11a/b/g/n/ac Wi-Fi, Bluetooth 4.2, NFC, GPS, GLONASS, and a compass." "With 32GB ($499), 64GB ($549), and 128GB ($649) storage options at relatively reasonable prices, the lack of expandable storage shouldn't be a problem for most users." "9 hours, 59 minutes of battery life" "The 64GB model we tested came with 53.67GB of available storage. "Editors' Choice for unlocked smartphones."
 
 Open Questions 
 
