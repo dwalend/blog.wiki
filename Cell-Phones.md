@@ -8,7 +8,7 @@ Way to tell if a Green D train is a leader or a chaser.
 Alexa - not a great option available for either, but more available on iPhone. (Could make for an interesting android project) http://www.techhive.com/article/3068187/software/apps-that-put-amazon-alexa-on-your-phone-arent-as-good-as-they-could-be.html
 Some platform I can hack. Android is better than iOS: Scala v Swift.
 Phone insurance - Definitely want that.
-
+Deb says "it needs to fit in your pocket."
 
 Keyboard?
 
@@ -21,6 +21,8 @@ Blutooth headset
 
 
 Which carrier? 
+
+T Mobile has the best coverage for Boston metrowest, but all are reasonable. http://www.pcmag.com/article/345123/fastest-mobile-networks-2016/10
 
 Small carriers - Consumer Cellular, Ting, and Republic Wireless - may be cheaper. Big carriers - AT&T, Sprint, T-Mobile, or Verizon Wireless - may have a better deal for multiple devices. (I have to pay per-device??)
 
@@ -72,6 +74,13 @@ Moto G ~ $220 with 16 GB . http://www.pcmag.com/article2/0,2817,2488823,00.asp "
 "True Android devotees should spring for the latest pair of Google Nexus handset, the 5X and 6P." http://www.cnet.com/topics/phones/buying-guide/
 
 Google Nexus 6P $470 http://www.pcmag.com/article2/0,2817,2493305,00.asp "...sensor hub (which powers Doze, the power-saving feature in Marshmallow that puts apps into deep sleep when unused), an accelerometer, a gyroscope, a barometer, a proximity/ambient light sensor, a hall sensor (to detect magnetic fields), dual-band (2.4 and 5GHz) 802.11a/b/g/n/ac Wi-Fi, Bluetooth 4.2, NFC, GPS, GLONASS, and a compass." "With 32GB ($499), 64GB ($549), and 128GB ($649) storage options at relatively reasonable prices, the lack of expandable storage shouldn't be a problem for most users." "9 hours, 59 minutes of battery life" "The 64GB model we tested came with 53.67GB of available storage. "Editors' Choice for unlocked smartphones."
+
+Alcatel Idol 4S $400 http://www.pcmag.com/review/346289/alcatel-idol-4s . Comes with a VR jig that basically straps the phone to your head. " LTE bands 2/4/5/7/12/17, so it works well on AT&T and T-Mobile networks" " Android 6.0.1 Marshmallow and Alcatel has promised that it will get an update to Android 7.0 Nougat" "combined SIM/microSD card slot below that. The 4S had no trouble working with a 200GB SanDisk card$78.69 at Amazon, and Alcatel says it can handle cards up to 512GB. "
+
+iphone 6s http://www.pcmag.com/article2/0,2817,2491886,00.asp $750-$850. I guess not for me.
+
+* Look into devices from OnePlus
+
 
 Open Questions 
 
