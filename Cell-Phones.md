@@ -5,10 +5,12 @@ Beam.in
 Uber and Lyft
 Some kind of map app.
 Way to tell if a Green D train is a leader or a chaser.
+Show a presentation. Is HDMI and a full-screen browser enough?
 Alexa - not a great option available for either, but more available on iPhone. (Could make for an interesting android project) http://www.techhive.com/article/3068187/software/apps-that-put-amazon-alexa-on-your-phone-arent-as-good-as-they-could-be.html
 Some platform I can hack. Android is better than iOS: Scala v Swift.
 Phone insurance - Definitely want that.
 Deb says "it needs to fit in your pocket."
+
 
 Keyboard?
 
