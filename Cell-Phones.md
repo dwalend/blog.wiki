@@ -10,6 +10,8 @@ Alexa - not a great option available for either, but more available on iPhone. (
 Some platform I can hack. Android is better than iOS: Scala v Swift.
 Phone insurance - Definitely want that.
 Deb says "it needs to fit in your pocket."
+Current security patches: http://www.computerworld.com/article/3098674/android/next-smartphone-purchase.html and http://www.computerworld.com/article/3052937/android/android-upgrade-report-card-marshmallow.html
+
 
 
 Keyboard?
@@ -57,6 +59,10 @@ OS
 Latest android OS is Marshmallow, 6.0. Previous was 5.1.
 ? what's the difference between 6.0 and 5.1 ?
 
+"Nougat likely launching in August, with the widely-rumored duo of HTC Nexuses apparently hanging back until at least September." http://www.androidcentral.com/lets-talk-about-lg-having-first-phone-android-70-nougat
+
+Nougat's new features are not critical, but are nice. In particular, notifications sound less annoying: http://www.computerworld.com/article/3110607/android/android-70-nougat-faq.html
+
 Latest apple OS is iOS 9
 
 
@@ -83,6 +89,8 @@ iphone 6s http://www.pcmag.com/article2/0,2817,2491886,00.asp $750-$850. I guess
 
 * Look into devices from OnePlus
 
+Why to buy Nexus (if Android) http://www.computerworld.com/article/3092228/android/nexus-phones-android.html - best security updates, OS updates, best fit into the ecosystem, and least gloppy bloatware.
+
 
 Open Questions 
 
@@ -96,6 +104,7 @@ Cost-to-own per month?
 
 Android vs ioS? Hack in Scala vs Swift?
 
+Or hack Scala on an iphone: https://chriskohlhepp.wordpress.com/java-on-iphone-and-ipad/ and https://chriskohlhepp.wordpress.com/qmole-bringing-the-free-world-of-linux-to-an-ipad-near-you/
 
 
 
