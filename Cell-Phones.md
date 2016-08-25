@@ -1,52 +1,58 @@
 What's important:
 
-Need texting. Maybe phones. Wifi (via xfinity when on the move) may be enough.
-Beam.in
-Uber and Lyft
-Some kind of map app.
-Way to tell if a Green D train is a leader or a chaser.
-Show a presentation. Is HDMI and a full-screen browser enough?
-Alexa - not a great option available for either, but more available on iPhone. (Could make for an interesting android project) http://www.techhive.com/article/3068187/software/apps-that-put-amazon-alexa-on-your-phone-arent-as-good-as-they-could-be.html
-Some platform I can hack. Android is better than iOS: Scala v Swift.
-Phone insurance - Definitely want that.
-Deb says "it needs to fit in your pocket."
+* Need texting to match other people's habbits 
+* Beam.in covers 2/3rds or more of my communication needs.
+* Email (currently smpt from godaddy, could be moved - AWS SES?)
+* Maybe phones. Wifi (via xfinity when on the move) won't be enough. Maybe next device.
+* Uber and Lyft
+* Some kind of map app.
+* Way to tell if a Green D train is a leader or a chaser.
+* Show a presentation. Is HDMI and a full-screen browser enough?
+* Phone insurance - Definitely want that.
+* Deb says "it needs to fit in your pocket so you can carry it to a park." , so either a handset (for existing pockets) or I change to utilikilts http://www.utilikilts.com/accessories/switchback/the-mocker.html .
+* Regular patch updates.
+
+For Hacking
+
+* Some platform I can hack. Android is better than iOS: Scala v Swift.
+* It doesn't look like the world is quite ready to let me replace the laptop with a phone.
+* Alexa - not a great option available for either, but more available on iPhone. (Could make for an interesting android project) http://www.techhive.com/article/3068187/software/apps-that-put-amazon-alexa-on-your-phone-arent-as-good-as-they-could-be.html
 Current security patches: http://www.computerworld.com/article/3098674/android/next-smartphone-purchase.html and http://www.computerworld.com/article/3052937/android/android-upgrade-report-card-marshmallow.html
+* Reliable OS upgrades
+* Keyboard?
+* Blutooth headset. "A few have buggy Bluetooth stacks that make pairing with headsets and in-car hands-free stereos a pain."
+* Cell modem for the computer? Does that even exist?
 
+General buying guides:
 
-
-Keyboard?
-
-Consumer reports - http://www.consumerreports.org/cro/cell-phones-services/buying-guide.htm
-
-
-Blutooth headset
-
-"A few have buggy Bluetooth stacks that make pairing with headsets and in-car hands-free stereos a pain."
+* "The carrier is the most important first choice" Consumer reports - http://www.consumerreports.org/cro/cell-phones-services/buying-guide.htm
 
 
 Which carrier? 
 
-T Mobile has the best coverage for Boston metrowest, but all are reasonable. http://www.pcmag.com/article/345123/fastest-mobile-networks-2016/10
+* I have to pay per-device??? I'll only be getting one, but that seems cheezy. I expect it's 95% of the time I'm using zero, 5% I'm using one, 0.04% I'm using two.
 
-Small carriers - Consumer Cellular, Ting, and Republic Wireless - may be cheaper. Big carriers - AT&T, Sprint, T-Mobile, or Verizon Wireless - may have a better deal for multiple devices. (I have to pay per-device??)
+* T Mobile has the best coverage for Boston metrowest, but all are reasonable. http://www.pcmag.com/article/345123/fastest-mobile-networks-2016/10
 
-Deb already has a prepaid plan. Maybe piggybacking on that would be OK.
+* Small carriers - Consumer Cellular, Ting, and Republic Wireless - are much less expensive. Big carriers - AT&T, Sprint, T-Mobile, or Verizon Wireless - may have a better deal for multiple devices. 
+** "The top four carriers in our Readers' Choice poll last year were all virtual: Consumer Cellular on AT&T, Republic Wireless on Sprint, and Straight Talk and MetroPCS on T-Mobile." AT&T owns Cricket; Sprint owns Boost and Virgin; T-Mobile owns MetroPCS; and Google owns Google Fi, which combines the Sprint and T-Mobile networks. ** Tracfone is another prominent virtual carrier, with spinoff brands like Straight Talk, Family Mobile, and Net10" http://www.pcmag.com/article2/0,2817,2367064,00.asp Deb already has a prepaid plan. 
+** "there are a few popular unlocked phones—most notably the Google Nexus series, the Moto X, and the iPhone 6 and 6s—that work just fine on all the national and prepaid carriers."
 
-GoogleFi - http://www.pcmag.com/article2/0,2817,2489872,00.asp - as of 8-2015, Nexus 6 only. Swaps between Sprint, T-mobile, and wifi (without dropping a call). Price is about right. Not sure if it's a google experiment or a long-term thing. Worth considering if either it works beyond nexus 6 or nexus 6 is the right fit.
+Which small carrier
 
-"The top four carriers in our Readers' Choice poll last year were all virtual: Consumer Cellular on AT&T, Republic Wireless on Sprint, and Straight Talk and MetroPCS on T-Mobile.
+* US Mobile's minimum is an a la cart menu, minimum is $2 + $2 for 100MB data (100 minutes of talk is $3, 100 texts is $2) "which is pretty impressive, and you can scale your plan up from there. The carrier uses T-Mobile's LTE network with any T-Mobile-compatible phone." https://www.usmobile.com/
 
-AT&T owns Cricket; Sprint owns Boost and Virgin; T-Mobile owns MetroPCS; and Google owns Google Fi, which combines the Sprint and T-Mobile networks. Tracfone is another prominent virtual carrier, with spinoff brands like Straight Talk, Family Mobile, and Net10" http://www.pcmag.com/article2/0,2817,2367064,00.asp
+* TPO at $8/month for 1,000 minutes and 500MB, $12.50 for 2 GB and scaling up to 7GB for $60. https://store.tpo.com/plans. Sprint.
 
-"there are a few popular unlocked phones—most notably the Google Nexus series, the Moto X, and the iPhone 6 and 6s—that work just fine on all the national and prepaid carriers."
+* Republic Wireless https://republicwireless.com/cell-phone-plans/ $20/mo for 1GB data. $30/mo for 2 GB. Wifi emphasis. Sprint or T-Mobile networks.
 
-"If you want to spend a total of $100-300 for your phone, opening yourself up to unlocked phones gives you some high-quality choices that aren't in carrier lineups. Blu Products sells several Android models in that price range, and we expect to see more from Huawei's Honor line in the future."
+* GoogleFi - http://www.pcmag.com/article2/0,2817,2489872,00.asp - as of 8-2015, Nexus 6 only. Swaps between Sprint, T-mobile, and wifi (without dropping a call). Price is about right. Not sure if it's a google experiment or a long-term thing. Worth considering if either it works beyond nexus 6 or nexus 6 is the right fit.
 
-US Mobile's minimum is an a la cart menu, minimum is $2 + $2 for 100MB data (100 minutes of talk is $3, 100 texts is $2) "which is pretty impressive, and you can scale your plan up from there. The carrier uses T-Mobile's LTE network with any T-Mobile-compatible phone." https://www.usmobile.com/
 
-TPO at $8/month for 1,000 minutes and 500MB, $12.50 for 2 GB and scaling up to 7GB for $60. https://store.tpo.com/plans. Sprint.
+Unlocked is the right choice in 2016:
 
-Republic Wireless https://republicwireless.com/cell-phone-plans/ $20/mo for 1GB data. $30/mo for 2 GB. Wifi emphasis. Sprint or T-Mobile networks.
+* "If you want to spend a total of $100-300 for your phone, opening yourself up to unlocked phones gives you some high-quality choices that aren't in carrier lineups. Blu Products sells several Android models in that price range, and we expect to see more from Huawei's Honor line in the future."
+
 
 How much data?
 
