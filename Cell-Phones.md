@@ -8,7 +8,8 @@ Summary: I'm waiting for the next versions of operating systems to be available 
 
 Cost-to-own the device will be between $500 and $1100 over the two-year expected life. About $300 will be connectivity. The rest is initial cost of the device. (That's up from $200 for two years with my dumb phone.)
 
-* Minimal network service on T-Mobile is a commodity which should come in at about $12/month, or ~$300 for two years, from US Mobile or a similar carrier.
+* Minimal network service on T-Mobile is a commodity which should come in at about $12/month, or ~$300 for two years, from US Mobile or a similar carrier. 
+* There's likely about $100 of "other" lurking in insurance and app costs.
 
 * The big open question is "When will the new OS versions come out?"
 
