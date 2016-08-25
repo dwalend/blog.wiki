@@ -1,9 +1,21 @@
+The Upshot: I'm waiting for the next versions of operating systems to be available on new phones. I have five sample contenders, none have the latest OS yet. I'll wait a few more weeks to give Nougat and iOS10 time to get to market.
+
+* iPhone 6S for $750 (64GB). http://www.apple.com/iphone/compare/
+* iPhone SE for $500 (64GB). http://www.apple.com/iphone/compare/
+* Nexus 6P $550 (64GB) $650 (128GB) https://store.google.com/config/nexus_6p
+* Nexus 5X (32 GB) $400 https://store.google.com/config/nexus_5x
+* Moto G ~ $230 with 32 GB 
+
+Cost-to-own the device will be between $500 and $1000.
+
+* Minimal network service on T-Mobile is a commodity which should come in at about $12/month, or ~$300 for two years, from US Mobile or a similar carrier.
+
 What's important:
 
 * Need texting to match other people's habbits 
-* Beam.in covers 2/3rds or more of my communication needs.
-* Email (currently smpt from godaddy, could be moved - AWS SES?)
-* Maybe phones. Wifi (via xfinity when on the move) won't be enough. Maybe next device.
+* Beam.in covers 2/3rds or more of my communication needs. http://beam.in/
+* Email (currently smpt from godaddy, could be moved - AWS SES? a problem for another day)
+* Maybe phone call service. wifi (via xfinity when on the move) won't be enough. Maybe next device.
 * Uber and Lyft
 * Some kind of map app.
 * Way to tell if a Green D train is a leader or a chaser.
