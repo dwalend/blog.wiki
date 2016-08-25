@@ -1,4 +1,4 @@
-Summary: I'm waiting for the next versions of operating systems to be available on new phones. I have five sample contenders, none have the latest OS yet. I'll wait a few more weeks to give Nougat and iOS10 time to get to market.
+Summary: I'm waiting for the next versions of operating systems to be available on new phones. I have five sample contenders, none have the latest OS yet. I'll wait a few more weeks to give Nougat and iPhone7/iOS10 time to get to market.
 
 * iPhone 6S for $750 (64GB). http://www.apple.com/iphone/compare/
 * iPhone SE for $500 (64GB). http://www.apple.com/iphone/compare/
