@@ -56,61 +56,46 @@ Unlocked is the right choice in 2016:
 
 How much data?
 
-I'm likely to use 2-4 GB/month. Dev instead of gaming, plus the commute.
+I'm likely to use 2-4 GB/month tops, ever. I suspect I'll be well under 100MB most months. Dev instead of gaming, plus the commute.
 "4G LTE networks beating many home Internet connections in terms of speed"
 
 
 OS
 
-Latest android OS is Marshmallow, 6.0. Previous was 5.1.
-? what's the difference between 6.0 and 5.1 ?
+* Latest Android OS is Marshmallow, 6.0. Previous was 5.1. Nougat is out, but not available yet.
 
 "Nougat likely launching in August, with the widely-rumored duo of HTC Nexuses apparently hanging back until at least September." http://www.androidcentral.com/lets-talk-about-lg-having-first-phone-android-70-nougat
 
 Nougat's new features are not critical, but are nice. In particular, notifications sound less annoying: http://www.computerworld.com/article/3110607/android/android-70-nougat-faq.html
 
-Latest apple OS is iOS 9
+* Latest apple OS is iOS 9. Next one is iOS 10. https://en.wikipedia.org/wiki/IOS_version_history#iOS_10 , out very soon.
 
 
 Devices
 
-Latest iPhones are iPhone 6 and 6S, for about $700.
+* iPhone 6S for $750 (64GB). http://www.apple.com/iphone/compare/
+* iPhone SE for $500 (64GB). http://www.apple.com/iphone/compare/
 
 Lots of Android phones in a table: http://www.pcmag.com/article2/0,2817,2483688,00.asp 
 
+* Nexus 6P $550 (64GB) $650 (128GB) https://store.google.com/config/nexus_6p
+
 "If you want a pure Google experience, then you want to go for either Nexus or Motorola devices, both of which deliver very clean, Google-centric versions of the software."
-
-
-Blu Life One X for ~ $150. PC magazine really liked it. http://www.pcmag.com/article2/0,2817,2497072,00.asp " Blu promises an update to Android 6.0 Marshmallow in early 2016."
-
-Moto G ~ $220 with 16 GB . http://www.pcmag.com/article2/0,2817,2488823,00.asp "Just picking up the phone reveals the time and your notifications, taking a lot of unnecessary Power button presses or screen taps out of the equation. In the camera, being able to tap anywhere on the screen to take a photo is hugely refreshing, and makes it much easier to take spur-of-the-moment shots. And Moto Assist automatically mutes the phone when you're sleeping." "On my 16GB unit, 11.81GB was free—that's the largest percentage of free space I've ever seen on a non-Google Android phone."
 
 "True Android devotees should spring for the latest pair of Google Nexus handset, the 5X and 6P." http://www.cnet.com/topics/phones/buying-guide/
 
 Google Nexus 6P $470 http://www.pcmag.com/article2/0,2817,2493305,00.asp "...sensor hub (which powers Doze, the power-saving feature in Marshmallow that puts apps into deep sleep when unused), an accelerometer, a gyroscope, a barometer, a proximity/ambient light sensor, a hall sensor (to detect magnetic fields), dual-band (2.4 and 5GHz) 802.11a/b/g/n/ac Wi-Fi, Bluetooth 4.2, NFC, GPS, GLONASS, and a compass." "With 32GB ($499), 64GB ($549), and 128GB ($649) storage options at relatively reasonable prices, the lack of expandable storage shouldn't be a problem for most users." "9 hours, 59 minutes of battery life" "The 64GB model we tested came with 53.67GB of available storage. "Editors' Choice for unlocked smartphones."
 
-Alcatel Idol 4S $400 http://www.pcmag.com/review/346289/alcatel-idol-4s . Comes with a VR jig that basically straps the phone to your head. " LTE bands 2/4/5/7/12/17, so it works well on AT&T and T-Mobile networks" " Android 6.0.1 Marshmallow and Alcatel has promised that it will get an update to Android 7.0 Nougat" "combined SIM/microSD card slot below that. The 4S had no trouble working with a 200GB SanDisk card$78.69 at Amazon, and Alcatel says it can handle cards up to 512GB. "
-
-iphone 6s http://www.pcmag.com/article2/0,2817,2491886,00.asp $750-$850. I guess not for me.
-
-* Look into devices from OnePlus
-
 Why to buy Nexus (if Android) http://www.computerworld.com/article/3092228/android/nexus-phones-android.html - best security updates, OS updates, best fit into the ecosystem, and least gloppy bloatware.
 
 
-Open Questions 
+* Nexus 5X (32 GB) $400 https://store.google.com/config/nexus_5x
 
-Can I use a tablet (iPad ?) as a phone? Is that the right fit? (Or an iPad and a watch?)
+* Moto G ~ $230 with 32 GB . http://www.pcmag.com/article2/0,2817,2488823,00.asp "Just picking up the phone reveals the time and your notifications, taking a lot of unnecessary Power button presses or screen taps out of the equation. In the camera, being able to tap anywhere on the screen to take a photo is hugely refreshing, and makes it much easier to take spur-of-the-moment shots. And Moto Assist automatically mutes the phone when you're sleeping." "On my 16GB unit, 11.81GB was free—that's the largest percentage of free space I've ever seen on a non-Google Android phone." https://www.motorola.com/us/products/motomaker/FLEXR10
 
-Alexa interface?
+* Alcatel Idol 4S $400 http://www.pcmag.com/review/346289/alcatel-idol-4s . Comes with a VR jig that basically straps the phone to your head. " LTE bands 2/4/5/7/12/17, so it works well on AT&T and T-Mobile networks" " Android 6.0.1 Marshmallow and Alcatel has promised that it will get an update to Android 7.0 Nougat" "combined SIM/microSD card slot below that. The 4S had no trouble working with a 200GB SanDisk card$78.69 at Amazon, and Alcatel says it can handle cards up to 512GB. "
 
-Watch-sized texting/phone?
+* Look into devices from OnePlus. OnePlus 3 is $400. Hard to get specs from their site. GSM only. 64GB http://www.cnet.com/products/oneplus-3-review/2/ https://oneplus.net/
 
-Cost-to-own per month?
-
-Android vs ioS? Hack in Scala vs Swift?
-
-Or hack Scala on an iphone: https://chriskohlhepp.wordpress.com/java-on-iphone-and-ipad/ and https://chriskohlhepp.wordpress.com/qmole-bringing-the-free-world-of-linux-to-an-ipad-near-you/
-
-
+* Blu Life One X for ~ $150. PC magazine really liked it. http://www.pcmag.com/article2/0,2817,2497072,00.asp " Blu promises an update to Android 6.0 Marshmallow in early 2016." but is still on lollipop.
 
