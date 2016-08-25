@@ -18,7 +18,7 @@ What's important:
 * Maybe phone call service. wifi (via xfinity when on the move) won't be enough. Maybe next device.
 * Uber and Lyft
 * Some kind of map app.
-* Way to tell if a Green D train is a leader or a chaser.
+* Way to tell if a Green D train is a leader or a chaser. http://transitapp.com/ and http://www.mbta.com/rider_tools/apps/
 * Show a presentation. Is HDMI and a full-screen browser enough?
 * Phone insurance - Definitely want that.
 * Deb says "it needs to fit in your pocket so you can carry it to a park." , so either a handset (for existing pockets) or I change to utilikilts http://www.utilikilts.com/accessories/switchback/the-mocker.html .
