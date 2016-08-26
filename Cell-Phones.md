@@ -5,27 +5,29 @@ Summary: I'm waiting for the next versions of operating systems to be available 
 * Nexus 6P $550 (64GB) $650 (128GB) https://store.google.com/config/nexus_6p
 * Nexus 5X (32 GB) $400 https://store.google.com/config/nexus_5x
 * Moto G ~ $230 with 32 GB 
+* Deb's old iPhone4 with its half-dead battery will be ~$350 to keep connected for two years.
 
 Cost-to-own the device will be between $500 and $1100 over the two-year expected life. About $300 will be connectivity. The rest is initial cost of the device. (That's up from $200 for two years with my dumb phone.)
 
 * Minimal network service on T-Mobile is a commodity which should come in at about $12/month, or ~$300 for two years, from US Mobile or a similar carrier. 
 * There's likely about $100 of "other" lurking in insurance and app costs.
 
-* The big open question is "When will the new OS versions come out?"
+* The big open question is "When will the new OS versions be available on devices?"
 
 What's important:
 
 * Need texting to match other people's habbits 
+* Two-factor authentication support for work. (Harvard is going to all-two-factor due to the Anonymous attack on HMS and Children's.)
 * Beam.in covers 2/3rds or more of my communication needs. http://beam.in/
 * Email (currently smpt from godaddy, could be moved - AWS SES? a problem for another day)
-* Maybe phone call service. wifi (via xfinity when on the move) won't be enough. Maybe next device.
+* Phone call service for those two calls I do make per month. wifi (via xfinity when on the move) won't be reliable enough. Maybe next device.
 * Uber and Lyft
 * Some kind of map app.
 * Way to tell if a Green D train is a leader or a chaser. http://transitapp.com/ and http://www.mbta.com/rider_tools/apps/
-* Show a presentation. Is HDMI and a full-screen browser enough?
+* Show a presentation, preferably from markdown. Is HDMI and a full-screen browser enough?
 * Phone insurance - Definitely want that.
 * Deb says "it needs to fit in your pocket so you can carry it to a park." , so either a handset (for existing pockets) or I change to utilikilts http://www.utilikilts.com/accessories/switchback/the-mocker.html .
-* Regular patch updates.
+* Regular security patch updates.
 
 For Hacking
 
@@ -52,6 +54,8 @@ Which carrier?
 * Small carriers - Consumer Cellular, Ting, and Republic Wireless - are much less expensive. Big carriers - AT&T, Sprint, T-Mobile, or Verizon Wireless - may have a better deal for multiple devices. 
 ** "The top four carriers in our Readers' Choice poll last year were all virtual: Consumer Cellular on AT&T, Republic Wireless on Sprint, and Straight Talk and MetroPCS on T-Mobile." AT&T owns Cricket; Sprint owns Boost and Virgin; T-Mobile owns MetroPCS; and Google owns Google Fi, which combines the Sprint and T-Mobile networks. ** Tracfone is another prominent virtual carrier, with spinoff brands like Straight Talk, Family Mobile, and Net10" http://www.pcmag.com/article2/0,2817,2367064,00.asp Deb already has a prepaid plan. 
 ** "there are a few popular unlocked phones—most notably the Google Nexus series, the Moto X, and the iPhone 6 and 6s—that work just fine on all the national and prepaid carriers."
+
+** Jason Ross likes Ting - good service.
 
 Which small carrier
 
@@ -83,13 +87,14 @@ OS
 
 Nougat's new features are not critical, but are nice. In particular, notifications sound less annoying: http://www.computerworld.com/article/3110607/android/android-70-nougat-faq.html
 
-* Latest apple OS is iOS 9. Next one is iOS 10. https://en.wikipedia.org/wiki/IOS_version_history#iOS_10 , out very soon.
+* Latest apple OS is iOS 9. Next one is iOS 10. https://en.wikipedia.org/wiki/IOS_version_history#iOS_10 , out very soon. 
 
 
 Devices
 
 * iPhone 6S for $750 (64GB). http://www.apple.com/iphone/compare/
 * iPhone SE for $500 (64GB). http://www.apple.com/iphone/compare/
+* iPhone 7 is also due out soon. Not expected to be as big a change as iPhone 8.
 
 Lots of Android phones in a table: http://www.pcmag.com/article2/0,2817,2483688,00.asp 
 
