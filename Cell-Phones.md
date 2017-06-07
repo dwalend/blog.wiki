@@ -61,7 +61,7 @@ Which small carrier
 
 * US Mobile's minimum is an a la cart menu, minimum is $2 + $2 for 100MB data (100 minutes of talk is $3, 100 texts is $2) "which is pretty impressive, and you can scale your plan up from there. The carrier uses T-Mobile's LTE network with any T-Mobile-compatible phone." https://www.usmobile.com/
 
-* TPO at $8/month for 1,000 minutes and 500MB, $12.50 for 2 GB and scaling up to 7GB for $60. https://store.tpo.com/plans. Sprint.
+* Turns out the prices I saw were an introductory rate, but I don't use that much data. TPO for $10 a month covers my needs. 500 minutes, 500 texts, and 250 MB data. https://store.tpo.com/plans. Sprint.
 
 * Republic Wireless https://republicwireless.com/cell-phone-plans/ $20/mo for 1GB data. $30/mo for 2 GB. Wifi emphasis. Sprint or T-Mobile networks.
 
